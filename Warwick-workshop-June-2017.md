@@ -66,13 +66,8 @@ identify the scope of the problem, which I thought I had identified
 and resolved but must have been mistaken as I thought the issue was
 restricted to odd degree fields.
 
-=====
-
-There are some other things which I hope to pick off (documentation,
-data quality, etc.), but these are minor.
-
-=====
-
 ## (5) Bianchi MFs
 
 Work on the development of "ModularForms/GL(2)/Bianchi" on which we had several discussions in the past.
+
+## (6) Minor things (documentation, data quality, etc.)
