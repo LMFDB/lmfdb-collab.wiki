@@ -70,3 +70,7 @@ restricted to odd degree fields.
 
 There are some other things which I hope to pick off (documentation,
 data quality, etc.), but these are minor.
+
+=====
+
+Work on the development of "ModularForms/GL(2)/Bianchi" on which we had several discussions in the past.
