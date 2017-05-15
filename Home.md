@@ -1,6 +1,6 @@
 Possible projects for the June Warwick meeting:
 
-(1) Insufficient Hecke eigenvalues
+# 1. Insufficient Hecke eigenvalues
 
 The issue is here:
   https://github.com/LMFDB/lmfdb/issues/1656
@@ -15,7 +15,7 @@ eigenvalues as primes, as the list of primes may increase; but they
 should be complete up to a specified point.)  But if this is a drastic
 action, the spaces should be recomputed.
 
-(2) L-functions data precomputed ( + Asai L-functions)
+# 2. L-functions data precomputed ( + Asai L-functions)
 
 The issues are here:
   https://github.com/LMFDB/lmfdb/issues/418
@@ -35,7 +35,7 @@ more coefficients) using Booker's code (which we barely understand).
 We'll have that data before Warwick, maybe already in beta; but we'd
 also like to know if we can claim that what we computed is rigorous.
 
-(3) Central Character
+# 3. Central Character
 
 The issue is here:
   https://github.com/LMFDB/lmfdb/issues/396
@@ -58,7 +58,7 @@ want to only show the HMFs with trivial character, since otherwise we
 have to display this character, and it opens an enormous issue of
 labelling and begs the question why we don't have other characters.
 
-(4) Cyclic permutation of eigenvalues (not matching elliptic curves)
+# 4. Cyclic permutation of eigenvalues (not matching elliptic curves)
 
 First step: I need to coordinate with y'all about the status of the
 elliptic curves and which ones are still missing.  I would like to
@@ -71,10 +71,10 @@ you can see a log of my elliptic curve searching, still working on
 some of the sextic fields (scroll to near the bottom).  Look at the
 list of commits to see how hard I have been working ;)
 
-(5) Development of "ModularForms/GL(2)/Bianchi".
+# 5. Development of "ModularForms/GL(2)/Bianchi".
 
-Prof.Cremona already has lists of weight 2 cuspidal Bianchi newforms over Euclidean imaginary quadratic fields (IQFs) with rational Hecke eigenvalues (up to some large level bound). We could start by putting these in (if they are not in already). The natural next step would be to first extend to cover all newforms and then to higher weights. We could link to elliptic curves over IQFs (they are already in) and the upcoming genus 2 curves over IQFs (see below).
+Prof. Cremona already has lists of weight 2 cuspidal Bianchi newforms over Euclidean imaginary quadratic fields (IQFs) with rational Hecke eigenvalues (up to some large level bound). We could start by putting these in (if they are not in already). The natural next step would be to first extend to cover all newforms and then to higher weights. We could link to elliptic curves over IQFs (they are already in) and the upcoming genus 2 curves over IQFs (see below).
 
-(6) Bianchi-modular genus 2 curves.
+# 6. Bianchi-modular genus 2 curves.
 
 A simple abelian surface over an imaginary quadratic field (IQF) F can be modular by a Bianchi modular form over F if it is of GL(2)-type or QM-type with all endomorphisms already defined over F. Ciaran has been compiling lists of such abelian surfaces (actually, of genus 2 curves giving such abelian surfaces). We should put these into LMFDB under the path "Varieties/Curves/Genus 2/OverNumberFields" and link them to Bianchi modular forms (see above). 
