@@ -1,6 +1,6 @@
-=====
+# Proposed work topics
 
-(1) Insufficient Hecke eigenvalues
+## (1) Insufficient Hecke eigenvalues
 
 The issue is here:
   https://github.com/LMFDB/lmfdb/issues/1656
@@ -15,7 +15,7 @@ eigenvalues as primes, as the list of primes may increase; but they
 should be complete up to a specified point.)  But if this is a drastic
 action, the spaces should be recomputed.
 
-(2) L-functions data precomputed ( + Asai L-functions)
+## (2) L-functions data precomputed ( + Asai L-functions)
 
 The issues are here:
   https://github.com/LMFDB/lmfdb/issues/418
@@ -35,7 +35,7 @@ more coefficients) using Booker's code (which we barely understand).
 We'll have that data before Warwick, maybe already in beta; but we'd
 also like to know if we can claim that what we computed is rigorous.
 
-(3) Central Character
+## (3) Central Character
 
 The issue is here:
   https://github.com/LMFDB/lmfdb/issues/396
@@ -58,7 +58,7 @@ want to only show the HMFs with trivial character, since otherwise we
 have to display this character, and it opens an enormous issue of
 labelling and begs the question why we don't have other characters.
 
-(4) Cyclic permutation of eigenvalues (not matching elliptic curves)
+## (4) Cyclic permutation of eigenvalues (not matching elliptic curves)
 
 First step: I need to coordinate with y'all about the status of the
 elliptic curves and which ones are still missing.  I would like to
@@ -72,5 +72,7 @@ There are some other things which I hope to pick off (documentation,
 data quality, etc.), but these are minor.
 
 =====
+
+## (5) Bianchi MFs
 
 Work on the development of "ModularForms/GL(2)/Bianchi" on which we had several discussions in the past.
