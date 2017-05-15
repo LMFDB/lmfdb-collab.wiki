@@ -2,8 +2,8 @@ Possible projects for the June Warwick meeting:
 
 # 1. Insufficient Hecke eigenvalues
 
-The issue is here:
-  https://github.com/LMFDB/lmfdb/issues/1656
+The issue is here: [#1656](https://github.com/LMFDB/lmfdb/issues/1656)
+
 The main issue is to have "no gaps".
 
 First step: write a short script first to see the scope of the problem
@@ -18,8 +18,8 @@ action, the spaces should be recomputed.
 # 2. L-functions data precomputed ( + Asai L-functions)
 
 The issues are here:
-  https://github.com/LMFDB/lmfdb/issues/418
-  https://github.com/LMFDB/lmfdb/issues/414
+  [#418](https://github.com/LMFDB/lmfdb/issues/418)
+  [#414](https://github.com/LMFDB/lmfdb/issues/414)
 
 First step: We need mathematical input from Andy: how many Dirichlet
 coefficients are needed (for reasonable precision in the zeros, to
@@ -38,7 +38,7 @@ also like to know if we can claim that what we computed is rigorous.
 # 3. Central Character
 
 The issue is here:
-  https://github.com/LMFDB/lmfdb/issues/396
+  [#396](https://github.com/LMFDB/lmfdb/issues/396)
 The forms coming out of the function HilbertCuspForms() do not
 necessarily have trivial central character; rather, they may have a
 character coming from the narrow class group of the base field.
