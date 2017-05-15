@@ -66,6 +66,11 @@ identify the scope of the problem, which I thought I had identified
 and resolved but must have been mistaken as I thought the issue was
 restricted to odd degree fields.
 
+At https://github.com/JohnCremona/ecnf-data/blob/master/curve_search.txt
+you can see a log of my elliptic curve searching, still working on
+some of the sextic fields (scroll to near the bottom).  Look at the
+list of commits to see how hard I have been working ;)
+
 (5) Development of "ModularForms/GL(2)/Bianchi".
 
 As previously discussed?
