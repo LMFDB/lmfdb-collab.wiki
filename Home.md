@@ -73,8 +73,8 @@ list of commits to see how hard I have been working ;)
 
 (5) Development of "ModularForms/GL(2)/Bianchi".
 
-As previously discussed?
+Prof.Cremona already has lists of weight 2 cuspidal Bianchi newforms over Euclidean imaginary quadratic fields (IQFs) with rational Hecke eigenvalues (up to some large level bound). We could start by putting these in (if they are not in already). The natural next step would be to first extend to cover all newforms and then to higher weights. We could link to elliptic curves over IQFs (they are already in) and the upcoming genus 2 curves over IQFs (see below).
 
 (6) Bianchi-modular genus 2 curves.
 
-Into LMFDB under the path "Varieties/Curves/Genus 2/OverNumberFields".
+A simple abelian surface over an imaginary quadratic field (IQF) F can be modular by a Bianchi modular form over F if it is of GL(2)-type or QM-type with all endomorphisms already defined over F. Ciaran has been compiling lists of such abelian surfaces (actually, of genus 2 curves giving such abelian surfaces). We should put these into LMFDB under the path "Varieties/Curves/Genus 2/OverNumberFields" and link them to Bianchi modular forms (see above). 
