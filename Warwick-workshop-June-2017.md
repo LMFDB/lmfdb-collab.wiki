@@ -1,5 +1,4 @@
 Blackboard, Monday morning:
-[picture](https://www.dropbox.com/sh/p11spr7cpecn52a/AACi9vc5NW6PTQP2aZXLyA9Oa?dl=0)
 
 Projects for the June Warwick meeting:
 
