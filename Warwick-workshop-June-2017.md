@@ -1,4 +1,4 @@
-Possible projects for the June Warwick meeting:
+Projects for the June Warwick meeting:
 
 # 1. Insufficient Hecke eigenvalues
 
@@ -75,7 +75,7 @@ list of commits to see how hard I have been working ;)
 
 # 5. Development of "ModularForms/GL(2)/Bianchi".
 
-Prof. Cremona already has lists of weight 2 cuspidal Bianchi newforms over Euclidean imaginary quadratic fields (IQFs) with rational Hecke eigenvalues (up to some large level bound). We could start by putting these in (if they are not in already). The natural next step would be to first extend to cover all newforms and then to higher weights. We could link to elliptic curves over IQFs (they are already in) and the upcoming genus 2 curves over IQFs (see below).
+John Cremona already has lists of weight 2 cuspidal Bianchi newforms over Euclidean imaginary quadratic fields (IQFs) with rational Hecke eigenvalues (up to some large level bound: see https://github.com/JohnCremona/bianchi-data). We could start by putting these in. The natural next step would be to first extend to cover all newforms and then to higher weights. We could link to elliptic curves over IQFs (they are already in) and the upcoming genus 2 curves over IQFs (see below).
 
 # 6. Bianchi-modular genus 2 curves.
 
